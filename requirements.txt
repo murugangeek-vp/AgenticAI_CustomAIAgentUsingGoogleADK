@@ -1,0 +1,5 @@
+# Add your project dependencies here, one per line.
+# Example:
+requests>=2.0
+python-dotenv
+google-adk
